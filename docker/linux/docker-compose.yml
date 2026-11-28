@@ -7,7 +7,7 @@ services:
     env_file:
       - ../../.env
     environment:
-      NAME: cachy-os-1
+      NAME: $(NAME_1)
     volumes:
       - runner-data-1:/home/docker/actions-runner
       - /var/run/docker.sock:/var/run/docker.sock
@@ -39,7 +39,7 @@ services:
     env_file:
       - ../../.env
     environment:
-      NAME: cachy-os-2
+      NAME: $(NAME_2)
     volumes:
       - runner-data-2:/home/docker/actions-runner
       - /var/run/docker.sock:/var/run/docker.sock
