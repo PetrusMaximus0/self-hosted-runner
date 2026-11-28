@@ -1,6 +1,6 @@
 services:
   runner-1:
-    # image: ghcr.io/youssefbrr/self-hosted-runner:latest
+    image: ghcr.io/petrusmaximus0/self-hosted-runner:latest
     #Uncomment to build locally instead of pulling from GHCR
     build: .
     restart: unless-stopped
@@ -32,7 +32,7 @@ services:
           memory: 256M
 
   runner-2:
-    # image: ghcr.io/youssefbrr/self-hosted-runner:latest
+    image: ghcr.io/petrusmaximus0/self-hosted-runner:latest
     # Uncomment to build locally instead of pulling from GHCR
     build: .
     restart: unless-stopped
